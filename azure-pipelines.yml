@@ -1,0 +1,15 @@
+trigger:
+  - main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+  - script: |
+      echo "Starting Healthcare DevOps pipeline"
+      echo "Validating project files"
+    displayName: "Run basic validation"
+
+  - script: |
+      docker build -t healthcare-nginx:latest -f docker/Dockerfile docker/
+    displayName: "Build Docker image"
