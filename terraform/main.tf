@@ -11,3 +11,4 @@ resource "azurerm_resource_group" "healthcare" {
     owner       = "devops-team"
   }
 }
+# Another engineer is updating Terraform configuration for AKS
